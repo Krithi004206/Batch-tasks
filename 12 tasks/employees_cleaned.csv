@@ -1,0 +1,8 @@
+emp_id,full_name,email,department,join_date,city
+1,John Doe,john.doe@example.com,HR,2023-01-15,New York
+2,Jane Smith,jane.smith@example.com,Finance,2023-02-20,Los Angeles
+3,Alice Johnson,NA,NA,2023-03-10,Chicago
+4,Michael Lee,michael.lee@example.com,IT,2023-04-05,Houston
+5,Sarah Brown,sarah.brown@example.com,Marketing,,Phoenix
+6,Bob Williams,NA,IT,2023-06-01,NA
+7,James Taylor,james.taylor@example.com,Finance,2023-07-22,Dallas

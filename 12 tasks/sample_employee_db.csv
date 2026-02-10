@@ -1,0 +1,9 @@
+emp_id,first_name,last_name,email,phone,department,join_date,city
+1,John,Doe,john.doe@example.com,123-456,HR,2023-01-15,New York
+2,Jane,Smith,jane.smith@example.com,234-567,Finance,2023-02-20,Los Angeles
+3,Alice,Johnson,,345-678,,2023-03-10,Chicago
+4,Michael,Lee,michael.lee@example.com,,IT,2023-04-05,Houston
+5,Sarah,Brown,sarah.brown@example.com,567-890,Marketing,,Phoenix
+6,Bob,Williams,,678-901,IT,2023-06-01,
+7,James,Taylor,james.taylor@example.com,789-012,Finance,2023-07-22,Dallas
+7,James,Taylor,james.taylor@example.com,789-012,Finance,2023-07-22,Dallas
